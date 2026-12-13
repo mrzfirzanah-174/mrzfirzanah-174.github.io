@@ -305,3 +305,23 @@ footer p {
     border-radius: 50%;
     display: block;
 }
+
+/* Faculty of Computing Logo */
+
+.brand-group {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+.brand-divider {
+    width: 1px;
+    height: 35px;
+    background: #C4D3C5;
+}
+
+.faculty-logo {
+    width: 170px;
+    height: auto;
+    display: block;
+}
